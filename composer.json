@@ -1,0 +1,21 @@
+{
+    "name": "msme/shop-pos",
+    "description": "API-first MSME Shop Management, Inventory & POS Billing System in Core PHP 8.2+ and MySQL 8+",
+    "type": "project",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-mbstring": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "sort-packages": true
+    }
+}
